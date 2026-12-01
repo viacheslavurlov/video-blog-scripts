@@ -111,5 +111,5 @@
 
 ---
 
-Автор: [Вячеслав Урлов](https://github.com/VyacheslavUrlov) ·
+Автор: [Вячеслав Урлов](https://github.com/viacheslavurlov) ·
 портфолио: [viacheslavurlov.ru](https://viacheslavurlov.ru/)
